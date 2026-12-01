@@ -35,7 +35,7 @@ jobs:
       # `none` analyzes JavaScript/TypeScript directly and lets CodeQL use
       # rust-analyzer for every Cargo project it finds, including scanner/.
       - name: Initialize CodeQL
-        uses: github/codeql-action/init@f051dc808ef3645eb0d08647ec751634ec2304ac # v4
+        uses: github/codeql-action/init@394261f58ca899c6084b9e4e4e20d50ca22a19f7 # v4
         with:
           languages: ${{ matrix.language }}
           build-mode: ${{ matrix.build-mode }}
