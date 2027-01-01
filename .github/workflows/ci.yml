@@ -209,7 +209,7 @@ jobs:
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
 
       - name: Install Rust ${{ matrix.rust-toolchain }}
-        uses: dtolnay/rust-toolchain@683b588c487a69d01f6c6ddf40f036ff682cc2c8 # master
+        uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # master
         with:
           toolchain: ${{ matrix.rust-toolchain }}
           components: rustfmt, clippy
@@ -280,7 +280,7 @@ jobs:
 
       - name: Install Rust stable (pinned via scanner/rust-toolchain.toml)
         if: needs.changes.outputs.scanner-wasm == 'true'
-        uses: dtolnay/rust-toolchain@683b588c487a69d01f6c6ddf40f036ff682cc2c8 # stable
+        uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # stable
         with:
           targets: wasm32-unknown-unknown
 
@@ -335,7 +335,7 @@ jobs:
 
       - name: Install Rust stable
         if: needs.changes.outputs.scanner-crate == 'true'
-        uses: dtolnay/rust-toolchain@683b588c487a69d01f6c6ddf40f036ff682cc2c8 # stable
+        uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # stable
         with:
           components: rustfmt, clippy
 
@@ -382,7 +382,7 @@ jobs:
 
       - name: Install Rust stable
         if: needs.changes.outputs.scanner-bench == 'true'
-        uses: dtolnay/rust-toolchain@683b588c487a69d01f6c6ddf40f036ff682cc2c8 # stable
+        uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # stable
         with:
           targets: wasm32-unknown-unknown
 
@@ -439,7 +439,7 @@ jobs:
 
       - name: Install Rust stable
         if: needs.changes.outputs.poseidon == 'true'
-        uses: dtolnay/rust-toolchain@683b588c487a69d01f6c6ddf40f036ff682cc2c8 # stable
+        uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # stable
 
       - name: Cache cargo registry and build artifacts
         if: needs.changes.outputs.poseidon == 'true'
